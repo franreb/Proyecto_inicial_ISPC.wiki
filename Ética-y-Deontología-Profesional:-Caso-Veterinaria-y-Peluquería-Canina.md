@@ -1,7 +1,7 @@
 
 1 - ¿Consideras que se ha cometido alguna infracción o algún delito?.
 
-Si, se cometieron varias infracciones 
+Si, se cometieron varias infracciones, se publicaron los datos personales de los clientes sin su consentimiento. 
 
 2 - ¿Qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
